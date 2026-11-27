@@ -1,9 +1,9 @@
 ---
-title: Annotation examples
+title: How to add examples?
 ---
 
 It is possible (and recommended) to add examples in guidelines pages.
-For this, `conll` code can directly be embedded in the page by adding using the `conll` tag:
+For this, the `conll` code can directly be embedded in the page by adding using the `conll` tag:
 
 ```
 
@@ -14,13 +14,13 @@ For this, `conll` code can directly be embedded in the page by adding using the 
 
 > [!warning]
 > For a proper rendering, one empty line should be added before the `<conll>` tag!
-> The code below, for instance, will not display the examples correctly.
-```
-Some text on the line before the tag is not allowed.
-<conll>
-… conll code …
-</conll>
-```
+> The code below, for instance, will not display the example correctly.
+> ```markdown
+>Some text on the line before the tag <conll> is not allowed.
+><conll>
+>… conll code …
+></conll>
+>```
 
 
 ## Examples
@@ -65,11 +65,11 @@ See below an exmaple of such highlight, with the corresponding code.
 <conll>
 # lang = English
 # text = I'm happy about colors.
-1	I	I	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	subj	_	SpaceAfter=No|highlight_dep=lightgreen
+1	I	I	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	subj	_	highlight_dep=lightgreen
 2	'm	be	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	happy	happy	ADJ	_	Degree=Pos	2	comp:pred	_	highlight=red
 4	about	about	ADP	_	_	3	mod	_	_
-5	colors	color	NOUN	_	Number=Sing	4	comp	_	highlight=blue|SpaceAfter=No
+5	colors	color	NOUN	_	Number=Sing	4	comp	_	highlight=blue
 6	.	.	PUNCT	_	_	2	punct	_	_
 </conll>
 
@@ -77,11 +77,11 @@ See below an exmaple of such highlight, with the corresponding code.
 <conll>
 # lang = English
 # text = I'm happy about colors.
-1	I	I	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	subj	_	SpaceAfter=No|highlight_dep=lightgreen
+1	I	I	PRON	_	Case=Nom|Number=Sing|Person=1|PronType=Prs	2	subj	_	highlight_dep=lightgreen
 2	'm	be	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin	0	root	_	_
 3	happy	happy	ADJ	_	Degree=Pos	2	comp:pred	_	highlight=red
 4	about	about	ADP	_	_	3	mod	_	_
-5	colors	color	NOUN	_	Number=Sing	4	comp	_	highlight=blue|SpaceAfter=No
+5	colors	color	NOUN	_	Number=Sing	4	comp	_	highlight=blue
 6	.	.	PUNCT	_	_	2	punct	_	_
 </conll>
 ```

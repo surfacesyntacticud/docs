@@ -6,12 +6,10 @@ scope:
 type: doc
 tags:
  - deprel
-status: "DRAFT: to be revised"
 ---
 
-# Subj without extension
 
-The `subj` relation is used for nominal subject:
+The `subj` relation can be used for nominal subject:
 
 <conll>
 # lang = English
@@ -19,4 +17,3 @@ The `subj` relation is used for nominal subject:
 2	man	man	NOUN	_	_	3	subj	_	_
 3	walks	walk	VERB	_	_	0	root	_	_
 </conll>
-
