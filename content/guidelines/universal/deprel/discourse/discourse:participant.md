@@ -3,9 +3,6 @@ title: discourse:participant
 request: pattern { X -[discourse:participant]-> Y }
 scope:
   schema: SUD
-  lang: 
-    - fsl
-    - gya
 type: doc
 tags:
  - deprel
