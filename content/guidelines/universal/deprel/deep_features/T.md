@@ -8,4 +8,4 @@ tags:
  - deep-feature
 ---
 
-The deep feature `@T` is used in relation `comp:obj@T` for [double object](guidelines/universal/construction/double_object) construction.
+The deep feature `@T` is used in relation `comp:obj@T` for a **theme** in a [double object](guidelines/universal/construction/double_object) construction.
