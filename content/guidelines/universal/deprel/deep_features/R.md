@@ -8,4 +8,4 @@ tags:
  - deep-feature
 ---
 
-The deep feature `@R` is used in relation `comp:obj@R` for [double object](guidelines/universal/construction/double_object) construction.
+The deep feature `@R` is used in relation `comp:obj@R` for a **recipient** in a [double object](guidelines/universal/construction/double_object) construction.
