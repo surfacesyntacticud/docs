@@ -1,6 +1,5 @@
 ---
 title: "Chikunda"
-type: doc
 status: "DRAFT: to be revised"
 ---
 
