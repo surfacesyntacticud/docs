@@ -20,7 +20,7 @@ By using 吗 (ma) at the end of the sentence, we can turn any sentence in a yes/
 3	吃	吃	VERB	_	_	2	comp:aux	_	Tone=1|Translit=chī
 4	个	个	NOUN	_	_	5	clf	_	Gloss=CLF|Grammar_Target=Yes|Tone=4|Translit=gè
 5	包	包	NOUN	_	_	3	comp:obj	_	Tone=1|Translit=bāo
-6	子	子	NOUN	_	_	5	@m	_	Tone=5|Translit=zi
+6	子	子	NOUN	_	_	5	/m	_	Tone=5|Translit=zi
 7	吗	吗	PART	_	Mood=Inter	2	discourse	_	Tone=5|Translit=ma|highlight=red
 8	？	？	PUNCT	_	_	2	punct	_	Translit=？
 </conll>
@@ -31,7 +31,7 @@ For indicating a choice between doing and not doing an action (or being and not 
 # text_en = Are they going to come or not?
 # translit = Tāmen lái bu lái?
 1	他	他	PRON	_	Number=Plur|Person=3	3	subj	_	Tone=1|Translit=tā
-2	们	们	PART	_	Number=Plur|Person=3	1	@m	_	Tone=5|Translit=men
+2	们	们	PART	_	Number=Plur|Person=3	1	/m	_	Tone=5|Translit=men
 3	来	来	VERB	_	_	0	root	_	Grammar_Target=Yes|Tone=2|Translit=lái|highlight=red
 4	不	不	ADV	_	Polarity=Neg	5	mod	_	Grammar_Target=Yes|Tone=4|Translit=bù|highlight=blue
 5	来	来	VERB	_	_	3	conj	_	Grammar_Target=Yes|Tone=2|Translit=lái|highlight=red
@@ -43,7 +43,7 @@ For indicating a choice between doing and not doing an action (or being and not 
 # translit = Nǐ bàba ​hē bu hējiǔ?
 1	你	你	PRON	_	Person=2	2	mod	_	Gloss=2SG|Tone=3|Translit=nǐ
 2	爸	爸	NOUN	_	_	4	subj	_	Tone=4|Translit=bà
-3	爸	爸	NOUN	_	_	2	conj:redup@m	_	Tone=4|Translit=bà
+3	爸	爸	NOUN	_	_	2	conj:redup/m	_	Tone=4|Translit=bà
 4	喝	喝	VERB	_	_	0	root	_	Grammar_Target=Yes|Tone=1|Translit=hē|highlight=red
 5	不	不	ADV	_	Polarity=Neg	6	mod	_	Grammar_Target=Yes|Tone=4|Translit=bù|highlight=blue
 6	喝	喝	VERB	_	_	4	conj	_	Grammar_Target=Yes|Tone=1|Translit=hē|highlight=red
@@ -76,16 +76,16 @@ When you want to present a choice between two or more options in a question, you
 # text_en = Do you want to eat Chinese food or French food?
 # translit = Nǐmen xiǎng chī Zhōngguó cài  háishì Fǎguó cài?
 1	你	你	PRON	_	Number=Plur|Person=2	3	subj	_	Gloss=2SG|Tone=3|Translit=nǐ
-2	们	们	PART	_	Number=Plur|Person=2	1	@m	_	Tone=5|Translit=men
+2	们	们	PART	_	Number=Plur|Person=2	1	/m	_	Tone=5|Translit=men
 3	想	想	AUX	_	_	0	root	_	Tone=3|Translit=xiǎng
 4	吃	吃	VERB	_	_	3	comp:aux	_	Tone=1|Translit=chī
 5	中	中	PROPN	_	_	7	mod	_	Tone=1|Translit=zhōng|highlight=blue
-6	国	国	PROPN	_	_	5	@m	_	Tone=2|Translit=guó|highlight=blue
+6	国	国	PROPN	_	_	5	/m	_	Tone=2|Translit=guó|highlight=blue
 7	菜	菜	NOUN	_	_	4	comp:obj	_	Tone=4|Translit=cài|highlight=blue
 8	还	还	CCONJ	_	_	12	cc	_	Grammar_Target=Yes|Tone=2|Translit=huán|highlight=red
-9	是	是	CCONJ	_	_	8	@m	_	Grammar_Target=Yes|Tone=4|Translit=shì|highlight=red
+9	是	是	CCONJ	_	_	8	/m	_	Grammar_Target=Yes|Tone=4|Translit=shì|highlight=red
 10	法	法	PROPN	_	_	12	mod	_	Tone=3|Translit=fǎ|highlight=blue
-11	国	国	PROPN	_	_	10	@m	_	Tone=2|Translit=guó|highlight=blue
+11	国	国	PROPN	_	_	10	/m	_	Tone=2|Translit=guó|highlight=blue
 12	菜	菜	NOUN	_	_	7	conj	_	Tone=4|Translit=cài|highlight=blue
 13	？	？	PUNCT	_	_	3	punct	_	Translit=？
 </conll>
@@ -126,9 +126,9 @@ In Mandarin Chinese, when transforming direct questions into embedded questions,
 9	这	这	DET	_	_	10	subj	_	Tone=4|Translit=zhè
 10	是	是	AUX	_	_	8	comp:obj	_	Tone=4|Translit=shì
 11	什	什	PRON	_	PronType=Int	13	mod	_	Tone=2|Translit=shén|highlight=red
-12	么	么	PRON	_	_	11	@m	_	Tone=5|Translit=me|highlight=red
+12	么	么	PRON	_	_	11	/m	_	Tone=5|Translit=me|highlight=red
 13	秘	秘	NOUN	_	_	10	comp:pred	_	Tone=4|Translit=mì
-14	密	密	NOUN	_	_	13	@m	_	Tone=4|Translit=mì
+14	密	密	NOUN	_	_	13	/m	_	Tone=4|Translit=mì
 15	了	了	PART	_	_	7	discourse	_	Gloss=PRF|Tone=5|Translit=le
 16	。	。	PUNCT	_	_	1	punct	_	Translit=。
 </conll>

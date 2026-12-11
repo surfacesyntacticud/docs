@@ -13,7 +13,7 @@ Like directional complements, the affirmative potential 得 de and negative pote
 # text_en = Have you finished washing the clothes?
 # translit = Yīfu nǐ xǐ hǎo le ma?
 1	衣	衣	NOUN	_	_	4	comp:obj	_	Tone=1|Translit=yī
-2	服	服	NOUN	_	_	1	@m	_	Tone=2|Translit=fú
+2	服	服	NOUN	_	_	1	/m	_	Tone=2|Translit=fú
 3	你	你	PRON	_	Person=2	4	subj	_	Gloss=2SG|Tone=3|Translit=nǐ
 4	洗	洗	VERB	_	_	0	root	_	Tone=3|Translit=xǐ|highlight=green
 5	好	好	ADJ	_	_	4	comp:res	_	Tone=3|Translit=hǎo|highlight=red
@@ -49,12 +49,12 @@ The verbs in this category include (non-neutral-tone versions of): 着 / zháo, 
 # translit = Nǐ zhème cōngming, kěndìng xué de huì.
 1	你	你	PRON	_	Person=2	4	subj	_	Gloss=2SG|Tone=3|Translit=nǐ
 2	这	这	DET	ADV	_	4	mod	_	Tone=4|Translit=zhè
-3	么	么	PART	_	_	2	@m	_	Tone=5|Translit=me
+3	么	么	PART	_	_	2	/m	_	Tone=5|Translit=me
 4	聪	聪	ADJ	_	_	0	root	_	Tone=1|Translit=cōng
-5	明	明	ADJ	_	_	4	@m	_	Tone=2|Translit=míng
+5	明	明	ADJ	_	_	4	/m	_	Tone=2|Translit=míng
 6	，	，	PUNCT	_	_	9	punct	_	Translit=，
 7	肯	肯	AUX	ADV	_	9	mod	_	Tone=3|Translit=kěn
-8	定	定	VERB	_	_	7	@m	_	Tone=4|Translit=dìng
+8	定	定	VERB	_	_	7	/m	_	Tone=4|Translit=dìng
 9	学	学	VERB	_	_	4	parataxis	_	Tone=2|Translit=xué|highlight=green
 10	得	得	PART	_	_	11	mod	_	Grammar_Target=Yes|Tone=2|Translit=dé|highlight=blue
 11	会	会	NOUN	_	_	9	comp:res	_	Tone=4|Translit=hùi|highlight=red

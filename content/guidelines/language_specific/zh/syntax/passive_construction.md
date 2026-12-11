@@ -45,12 +45,12 @@ The relation between the auxiliary and the verb is marked comp:aux@pass. The sub
 # url = https://resources.allsetlearning.com/chinese/grammar/ASGGOUJB
 1	我	我	PRON	_	Person=1	6	subj@pass	_	Gloss=1SG|Tone=3|Translit=wǒ
 2	差	差	ADV	_	_	6	mod	_	Grammar_Target=Yes|Tone=4|Translit=chà
-3	点	点	ADV	_	_	2	@m	_	Grammar_Target=Yes|Tone=3|Translit=diǎn
-4	儿	儿	PART	_	_	3	@m	_	Grammar_Target=Yes|Tone=2|Translit=ér
+3	点	点	ADV	_	_	2	/m	_	Grammar_Target=Yes|Tone=3|Translit=diǎn
+4	儿	儿	PART	_	_	3	/m	_	Grammar_Target=Yes|Tone=2|Translit=ér
 5	没	没	ADV	_	Polarity=Neg	6	mod	_	Grammar_Target=Yes|Tone=2|Translit=méi
 6	被	被	AUX	_	_	0	root	_	Tone=4|Translit=bèi|highlight=red
 7	发	发	VERB	_	_	6	comp:aux@pass	_	Tone=1|Translit=fā
-8	现	现	NOUN	_	_	7	@m	_	Tone=4|Translit=xiàn
+8	现	现	NOUN	_	_	7	/m	_	Tone=4|Translit=xiàn
 9	。	。	PUNCT	_	_	6	punct	_	Translit=。
 </conll>
 
@@ -67,7 +67,7 @@ When the passive marker is "叫", "让" or "给", the doer of the action cannot 
 2	都	都	ADV	_	_	3	mod	_	Tone=1|Translit=dū
 3	给	给	AUX	_	_	0	root	_	Grammar_Target=Yes|Tone=3|Translit=gěi|highlight=red
 4	你	你	PRON	_	Number=Plur|Person=2	3	comp:obj@pass	_	Gloss=2SG|Tone=3|Translit=nǐ
-5	们	们	PART	_	Number=Plur|Person=2	4	@m	_	Tone=5|Translit=men
+5	们	们	PART	_	Number=Plur|Person=2	4	/m	_	Tone=5|Translit=men
 6	吃	吃	VERB	_	_	3	comp:aux@pass	_	Tone=1|Translit=chī
 7	完	完	VERB	_	_	6	comp:res	_	Tone=2|Translit=wán
 8	了	了	PART	_	_	3	aspect	_	Gloss=PRF|Tone=5|Translit=le

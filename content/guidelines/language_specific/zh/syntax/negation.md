@@ -20,7 +20,7 @@ Negation of a verb :
 # text_en = We don't drink alcohol.
 # url = https://resources.allsetlearning.com/chinese/grammar/ASGIPYFV
 1	我	我	PRON	_	Number=Plur|Person=1	4	subj	_	_
-2	们	们	PART	_	Number=Plur|Person=1	1	@m	_	_
+2	们	们	PART	_	Number=Plur|Person=1	1	/m	_	_
 3	不	不	ADV	_	Polarity=Neg	4	mod	_	highlight=red
 4	喝	喝	VERB	_	_	0	root	_	_
 5	酒	酒	NOUN	_	_	4	comp:obj	_	_
@@ -51,12 +51,12 @@ Negation of the copula 是 :
 # text_en = They are not bad kids.
 # url = https://resources.allsetlearning.com/chinese/grammar/ASGIPYFV
 1	他	他	PRON	_	Number=Plur|Person=3	4	subj	_	_
-2	们	们	PART	_	Number=Plur|Person=3	1	@m	_	_
+2	们	们	PART	_	Number=Plur|Person=3	1	/m	_	_
 3	不	不	ADV	_	Polarity=Neg	4	mod	_	highlight=red
 4	是	是	VERB	_	_	0	root	_	_
 5	坏	坏	ADJ	_	_	6	mod	_	_
 6	孩	孩	NOUN	_	_	4	comp:pred	_	_
-7	子	子	NOUN	_	_	6	@m	_	_
+7	子	子	NOUN	_	_	6	/m	_	_
 8	。	。	PUNCT	_	_	4	punct	_	_
 </conll>
 
@@ -90,7 +90,7 @@ Negation of the existence VERB 有 (yǒu - to have) :
 2	没	没	ADV	_	_	3	mod	_	highlight=red
 3	有	有	VERB	_	_	0	root	_	_
 4	问	问	NOUN	_	_	3	comp:obj	_	_
-5	题	题	NOUN	_	_	4	@m	_	_
+5	题	题	NOUN	_	_	4	/m	_	_
 6	。	。	PUNCT	_	_	3	punct	_	_
 </conll>
 
@@ -119,7 +119,7 @@ When negating the perfective 有, this last one can be ommitted and the 没 will
 # url = https://resources.allsetlearning.com/chinese/grammar/ASGAUCXK
 1	你	你	PRON	_	Person=2	5	subj	_	_
 2	昨	昨	NOUN	_	_	5	mod	_	_
-3	天	天	NOUN	_	_	2	@m	_	_
+3	天	天	NOUN	_	_	2	/m	_	_
 4	没	没	ADV	_	Polarity=Neg	5	mod	_	highlight=red
 5	回	回	VERB	_	_	0	root	_	_
 6	家	家	NOUN	_	_	5	comp:obj	_	_

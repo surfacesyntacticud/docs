@@ -31,13 +31,13 @@ VERB<-[comp:dir]- A
 6	了	了	PART	_	_	4	discourse	_	Gloss=PRF|Tone=5|Translit=le
 7	，	，	PUNCT	_	_	4	punct	_	Translit=，
 8	我	我	PRON	_	Person=1	10	subj	_	Gloss=1SG|Tone=3|Translit=wǒ
-9	不	不	ADV	_	_	10	@m	_	Grammar_Target=Yes|Tone=4|Translit=bù
+9	不	不	ADV	_	_	10	/m	_	Grammar_Target=Yes|Tone=4|Translit=bù
 10	得	得	AUX	_	_	4	parataxis:new	_	Grammar_Target=Yes|Tone=2|Translit=dé
-11	不	不	ADV	_	Polarity=Neg	10	@m	_	Grammar_Target=Yes|Tone=4|Translit=bù
+11	不	不	ADV	_	Polarity=Neg	10	/m	_	Grammar_Target=Yes|Tone=4|Translit=bù
 12	退	退	VERB	_	_	10	comp:aux	_	Tone=4|Translit=tùi|highlight=green
 13	出	出	VERB	_	_	12	comp:dir	_	Tone=1|Translit=chū|highlight=red
 14	比	比	NOUN	_	_	13	comp:obj	_	Tone=3|Translit=bǐ
-15	赛	赛	NOUN	_	_	14	@m	_	Tone=4|Translit=sài
+15	赛	赛	NOUN	_	_	14	/m	_	Tone=4|Translit=sài
 16	。	。	PUNCT	_	_	10	punct	_	Translit=。
 </conll>
 
@@ -55,11 +55,11 @@ VERB<-[comp:dir]- B
 # text_en = The teacher is currently walking towards us.
 # translit = Lǎoshī zhèng xiàng wǒmen zǒu lái.
 1	老	老	NOUN	_	_	7	subj	_	Tone=3|Translit=lǎo
-2	师	师	NOUN	_	_	1	@m	_	Tone=1|Translit=shī
+2	师	师	NOUN	_	_	1	/m	_	Tone=1|Translit=shī
 3	正	正	ADV	_	_	7	mod	_	Tone=4|Translit=zhèng
 4	向	向	ADP	_	_	7	comp:obl	_	Grammar_Target=Yes|Tone=4|Translit=xiàng
 5	我	我	PRON	_	Number=Plur|Person=1	4	comp:obj	_	Gloss=1SG|Tone=3|Translit=wǒ
-6	们	们	PART	_	Number=Plur|Person=1	5	@m	_	Tone=5|Translit=men
+6	们	们	PART	_	Number=Plur|Person=1	5	/m	_	Tone=5|Translit=men
 7	走	走	VERB	_	_	0	root	_	Tone=3|Translit=zǒu|highlight=green
 8	来	来	VERB	_	_	7	comp:dir	_	Tone=2|Translit=lái||highlight=blue
 9	。	。	PUNCT	_	_	7	punct	_	Translit=。
@@ -72,12 +72,12 @@ VERB<-[comp:dir]- B
 # translit = Wǒ tiān tiān zǒulù qù gōngsī.
 1	我	我	PRON	_	Person=1	4	subj	_	Gloss=1SG|Tone=3|Translit=wǒ
 2	天	天	NOUN	_	_	4	mod@freq	_	Grammar_Target=Yes|Tone=1|Translit=tiān
-3	天	天	NOUN	_	_	2	conj:redup@m	_	Grammar_Target=Yes|Tone=1|Translit=tiān
+3	天	天	NOUN	_	_	2	conj:redup/m	_	Grammar_Target=Yes|Tone=1|Translit=tiān
 4	走	走	VERB	_	_	0	root	_	Tone=3|Translit=zǒu|highlight=green
 5	路	路	NOUN	_	_	4	comp:obj	_	Tone=4|Translit=lù
 6	去	去	VERB	_	_	4	comp:dir	_	Tone=4|Translit=qù|highlight=blue
 7	公	公	NOUN	_	_	6	comp:obj	_	Tone=1|Translit=gōng
-8	司	司	NOUN	_	_	7	@m	_	Tone=1|Translit=sī
+8	司	司	NOUN	_	_	7	/m	_	Tone=1|Translit=sī
 9	。	。	PUNCT	_	_	4	punct	_	Translit=。
 </conll>
 
@@ -125,7 +125,7 @@ A+B directional construction can occur by itself without complementing a verb (i
 # translit = Wǒ kěyǐ jìnlái ma?
 1	我	我	PRON	_	Person=1	2	subj	_	Gloss=1SG|Tone=3|Translit=wǒ
 2	可	可	AUX	_	_	0	root	_	Grammar_Target=Yes|Tone=3|Translit=kě
-3	以	以	AUX	_	_	2	@m	_	Grammar_Target=Yes|Tone=3|Translit=yǐ
+3	以	以	AUX	_	_	2	/m	_	Grammar_Target=Yes|Tone=3|Translit=yǐ
 4	进	进	VERB	_	_	2	comp:aux	_	Tone=4|Translit=jìn|highlight=red
 5	来	来	VERB	_	_	4	comp:dir	_	Tone=2|Translit=lái|highlight=blue
 6	吗	吗	PART	_	Mood=Inter	2	discourse	_	Tone=5|Translit=ma

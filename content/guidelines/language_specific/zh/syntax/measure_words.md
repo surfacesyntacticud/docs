@@ -28,7 +28,7 @@ The dependant will be the quantity and/or the determinant
 5	十	十	NUM	_	NumType=Card	4	flat	_	_
 6	个	个	NOUN	_	_	7	clf	_	highlight=red
 7	饺	饺	NOUN	_	_	3	comp:obj	_	highlight=#3eaa0c
-8	子	子	NOUN	_	_	7	@m	_	highlight=#3eaa0c
+8	子	子	NOUN	_	_	7	/m	_	highlight=#3eaa0c
 9	。	。	PUNCT	_	_	2	punct	_	_
 </conll>
 
@@ -45,7 +45,7 @@ The dependant will be the quantity and/or the determinant
 5	两	两	NUM	_	NumType=Card	6	mod	_	_
 6	句	句	NOUN	_	_	7	clf	_	highlight=red
 7	中	中	NOUN	_	_	4	comp:obj	_	highlight=#3eaa0c
-8	文	文	NOUN	_	_	7	@m	_	highlight=#3eaa0c
+8	文	文	NOUN	_	_	7	/m	_	highlight=#3eaa0c
 9	。	。	PUNCT	_	_	3	punct	_	_
 </conll>
 
@@ -64,7 +64,7 @@ When a classifier is used without a finite number but with a determinant, it act
 3	菜	菜	NOUN	_	_	5	subj	_	highlight=#3eaa0c
 4	多	多	ADV	_	_	5	mod	_	_
 5	好	好	ADJ	_	_	0	root	_	_
-6	吃	吃	VERB	_	_	5	mod@m	_	_
+6	吃	吃	VERB	_	_	5	mod/m	_	_
 7	啊	啊	PART	_	_	5	discourse	_	_
 8	！	！	PUNCT	_	_	5	punct	_	_
 </conll>
@@ -81,6 +81,6 @@ When a classifier is used without a finite number but with a determinant, it act
 3	事	事	NOUN	_	_	5	subj	_	highlight=#3eaa0c
 4	最	最	ADV	_	_	5	mod	_	_
 5	麻	麻	ADJ	_	_	0	root	_	_
-6	烦	烦	ADJ	_	_	5	@m	_	_
+6	烦	烦	ADJ	_	_	5	/m	_	_
 7	。	。	PUNCT	_	_	5	punct	_	_
 </conll>

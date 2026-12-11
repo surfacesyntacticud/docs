@@ -20,7 +20,7 @@ The filler word is annotated as an interjection (INTJ) and with a discourse rela
 ## Structures
 
 ### - 那个
-As there is no syntactic relation between 那 and 个, we annotate with a det@m relation.
+As there is no syntactic relation between 那 and 个, we annotate with a det/m relation.
 
 <conll>
 # sent_id = 761
@@ -28,7 +28,7 @@ As there is no syntactic relation between 那 and 个, we annotate with a det@m 
 # pinyin = Nèige... zhèyàng zuò bù hǎo ba?
 # text_en = Ummm, it's not good to do it this way?
 # url = https://resources.allsetlearning.com/chinese/grammar/ASG8VJM8
-1	那	那	DET	_	_	2	det@m	_	highlight=red
+1	那	那	DET	_	_	2	det/m	_	highlight=red
 2	个	个	NOUN	INTJ	_	9	discourse	_	highlight=red
 3	⋯	⋯	PUNCT	_	_	2	punct	_	_
 4	⋯	⋯	PUNCT	_	_	2	punct	_	_
