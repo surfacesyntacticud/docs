@@ -72,5 +72,5 @@ The semantic distinction between reflexive meaning (_je me rase_) and reciprocal
 </conll>
 
 > [!warning]
-> See [#38](https://github.com/surfacesyntacticud/guidelines/issues/38)
+> See [#41](hthttps://github.com/surfacesyntacticud/docs/issues/41)
 

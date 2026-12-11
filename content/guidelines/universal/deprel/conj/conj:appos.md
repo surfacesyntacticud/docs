@@ -66,4 +66,4 @@ The secind conjunct in apposition forms a predication in the background: in *Mar
 </conll>
 
 > [!tips]
-> Related discussion: [#59](https://github.com/surfacesyntacticud/guidelines/issues/59)
+> Related discussion: [#53](hhttps://github.com/surfacesyntacticud/docs/issues/53)

@@ -72,7 +72,7 @@ It is sometimes not trivial to chose between the part of speech `AUX` and `VERB`
 </conll>
 
 > [!info]
-> See issue [#11](https://github.com/surfacesyntacticud/guidelines/issues/11) about the distinction between `AUX` and `VERB`.
+> See issue [#25](https://github.com/surfacesyntacticud/docs/issues/25) about the distinction between `AUX` and `VERB`.
 
 
 

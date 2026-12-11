@@ -6,5 +6,5 @@ status: "DRAFT: to be revised"
 # Non trivial annotation 
 
 This sections sums up discussion about non trivial annotations.
-You can find them [here](https://github.com/surfacesyntacticud/guidelines/issues).
+You can find them [here](https://github.com/surfacesyntacticud/docs/issues).
 You can also make some request, recommandation, remark or ask questions about the guidelines and the annotations there. 

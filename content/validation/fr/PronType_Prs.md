@@ -58,6 +58,7 @@ type: valid
 This validation pebble list all known `form` of personal pronouns in French.
 
 > [!info] See also
-> - [SUD#33](https://github.com/surfacesyntacticud/guidelines/issues/33)
-> - [SUD#55](https://github.com/surfacesyntacticud/guidelines/issues/57)
+> - [SUD#36](https://github.com/surfacesyntacticud/docs/issues/36)
+> - [SUD#57](https://github.com/surfacesyntacticud/guidelines/issues/57)
 
+  
